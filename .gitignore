@@ -1,0 +1,12 @@
+# Python & VSCode
+venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+.DS_Store
